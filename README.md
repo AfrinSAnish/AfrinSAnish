@@ -56,8 +56,9 @@ I'm a 19-year-old student doing a **B.Tech in CSE (Cybersecurity) at VIT Vellore
 Black belt in karate · State-level netball · Basketball · Guitar and ukulele · Digital art · Writing · Singing
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AfrinSAnish&show_icons=true&theme=algolia&hide_border=true&bg_color=0d1117&text_color=2dffb5&icon_color=1b9c85" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AfrinSAnish&layout=compact&theme=algolia&hide_border=true&bg_color=0d1117&text_color=2dffb5" />
+  <img src="https://img.shields.io/github/followers/AfrinSAnish?style=for-the-badge&logo=github&color=2DFFB5&labelColor=0d1117" />
+  <img src="https://img.shields.io/github/stars/AfrinSAnish?style=for-the-badge&logo=github&color=2DFFB5&labelColor=0d1117" />
+  <img src="https://img.shields.io/github/last-commit/AfrinSAnish/ADDC_2026?style=for-the-badge&label=last%20commit&color=2DFFB5&labelColor=0d1117" />
 </p>
 
 <p align="center"><i>Code is poetry. Security is responsibility.</i></p>
