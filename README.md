@@ -1,98 +1,63 @@
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&pause=1000&color=2DFFB5&center=true&width=900&lines=Hey%2C+I'm+AFRIN+S+ANISH+%F0%9F%91%8B;Software+Alchemist)
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&pause=1000&color=2DFFB5&center=true&width=900&lines=Built+with+💖+and+🍵)
+<h1 align="center">Hi, I'm Afrin S Anish 👋</h1>
 
----
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2DFFB5&center=true&vCenter=true&width=600&lines=Cybersecurity+%2B+Data+Science+student;Android+%26+full-stack+developer;Drones%2C+robotics+and+brain-computer+interfaces" alt="Typing SVG" /></a>
+</p>
 
-## 💚 **About Me**
+<p align="center">
+  <a href="https://linkedin.com/in/afrin-s-anish-27b824374"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:afrinsanish@gmail.com"><img src="https://img.shields.io/badge/Email-2DFFB5?style=for-the-badge&logo=gmail&logoColor=black" /></a>
+  <a href="https://www.idukkicolours.com"><img src="https://img.shields.io/badge/Website-0d1117?style=for-the-badge&logo=googlechrome&logoColor=2DFFB5" /></a>
+</p>
 
-```
-> AFRIN S ANISH
-> 19 | CSE Cybersecurity | Data Science
-```
+## About
 
-**What I'm Doing Right Now:**
-- 🎓 B.Tech CSE (Cybersecurity) @ VIT Vellore
-- 📊 BS Data Science @ IIT Madras
-- 🚀 Contributing to GSSoC 2026 (AI/Agents Track)
-- 🔬 Publishing research papers
+I'm a 19-year-old student doing a **B.Tech in CSE (Cybersecurity) at VIT Vellore** alongside a **BS in Data Science at IIT Madras**. I build things that sit between software and hardware: Android apps, web back ends, drone software and EEG-driven control systems. I also write research papers.
 
----
+**Right now**
+- Contributing to **GSSoC 2026** (AI/Agents track)
+- Working on research papers
+- Building Android apps with Kotlin and Jetpack Compose
+- Simulating autonomous drones with ROS 2 and Gazebo
 
-## 🛠️ **Tech Stack**
+**Roles:** Core member at SAE India · Junior core at Rotor FPV
 
-| Category | Tools |
-|----------|-------|
-| **Languages** | Python • C++ • C • Java • Kotlin |
-| **Frontend** | React • HTML • CSS • UI/UX Design |
-| **Backend** | FastAPI • Flask • RESTful APIs • MySQL |
-| **Mobile** | Kotlin • Jetpack Compose • Android Native |
-| **Cyber & Data** | Cybersecurity • Data Science • ML  |
-| **DevOps & Cloud** | Git • Firebase • Google Cloud • Cloud Services |
+## Tech stack
 
----
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
 
-## 🚀 **Featured Projects**
+## Featured projects
 
-### 🧠 Brain-Controlled Wheelchair ⭐
-> Using EEG sensors to control movement | Hackathon Winner
+| Project | What it is | Stack |
+|---|---|---|
+| 🧠 [**Brain-Controlled Wheelchair**](https://github.com/AfrinSAnish/bcw-project) | Wheelchair controlled with EEG signals. Hackathon winner. | Python (MNE), ML, Arduino, Webots |
+| 🚁 [**ADDC 2026**](https://github.com/AfrinSAnish/ADDC_2026) | Autonomous drone design and control architecture, simulated end to end. | ROS 2 Jazzy, Gazebo Harmonic |
+| 🔄 [**Hackgrid-26**](https://github.com/AfrinSAnish/Hackgrid-26) | Legacy modernization pipeline. It turns a legacy app's business logic into a modern app and checks that the two behave the same. | React, TypeScript, Express |
+| 📱 [**Coin Tracker**](https://github.com/AfrinSAnish/coin-tracker) | Android app for tracking coins. | Kotlin |
+| 🎬 [**Netflix UI Clone**](https://github.com/AfrinSAnish/NetflixClone) | Streaming-style UI clone. | Kotlin |
 
-**Stack:** FastAPI | React | Kotlin | Firebase  
-**What:** Full-stack solution controlling hardware via brainwaves  
-**Result:** Made people go "WAIT, HOW?!"
+## Beyond code
 
-### 📺 Netflix UI Clone
-> Pixel-perfect responsive design with smooth animations
+Black belt in karate · State-level netball · Basketball · Guitar and ukulele · Digital art · Writing · Singing
 
-**Stack:** React | CSS | Responsive Design  
-**Features:** Smooth transitions • Mobile optimized • Production ready  
-**Result:** Masterclass in modern frontend design
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AfrinSAnish&show_icons=true&theme=algolia&hide_border=true&bg_color=0d1117&text_color=2dffb5&icon_color=1b9c85" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AfrinSAnish&layout=compact&theme=algolia&hide_border=true&bg_color=0d1117&text_color=2dffb5" />
+</p>
 
-## 🏆 **Achievements**
-
-```
-✓ GSSoC 2026 Contributor        ✓ 85+ GitHub Repositories
-✓ SAE India - Core Member       ✓ Rotor FPV - Junior Core
-```
-
----
-
-## ⚡ **Beyond Code**
-
-Not just a developer — I'm a **complete creative person**:
-
-🥋 **Black Belt Karate** • 🏐 **State-Level Netball** • 🎸 **Guitar Player**  
-🎵 **Ukulele Learner**   • 🎨 **Digital Artist**      • ✍️ **Writer**  
-🎤 **Singer**            • 🏀 **Basketball**          • 📚 **Always Learning**
-
----
-
-## 📊 **GitHub Stats**
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=algolia&hide_border=true&bg_color=0d1117&text_color=2dffb5&icon_color=1b9c85)](https://github.com/YOURUSERNAME)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=algolia&hide_border=true&bg_color=0d1117&text_color=2dffb5)](https://github.com/YOURUSERNAME)
-
----
-
-## 🔗 **Let's Connect**
-
-📧 **Email:** afrinsanish@gmail.com  
-💼 **LinkedIn:** [linkedin.com/in/afrin-s-anish](https://linkedin.com/in/afrin-s-anish-27b824374)  
-💻 **GitHub:** [@AfrinSAnish](https://github.com/AfrinSAnish)  
-
----
-
-## 🚀 **What's Next?**
-
-🔐 Publishing cybersecurity research globally  
-🤖 Building AI/ML projects for GSSoC 2026  
-📱 Launching next-gen Android applications  
-🔬 Patent applications coming soon  
-💡 Innovative products in the works
-
----
-
-> *"Code is poetry. Security is responsibility. Innovation is our duty."*
-
-
-Last Updated: May 2026 | Status: 🟢 Always Shipping
+<p align="center"><i>Code is poetry. Security is responsibility.</i></p>
