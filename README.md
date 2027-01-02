@@ -12,15 +12,14 @@
 
 ## About
 
-I'm a 19-year-old student doing a **B.Tech in CSE (Cybersecurity) at VIT Vellore** alongside a **BS in Data Science at IIT Madras**. I build things that sit between software and hardware: Android apps, web back ends, drone software and EEG-driven control systems. I also write research papers.
+I'm a 19-year-old student doing a **B.Tech in CSE (Cybersecurity) at VIT Vellore** alongside a **BS in Data Science at IIT Madras**. I build things that sit between software and hardware: Android apps, web apps and drone software. I also co-author research and work on a brain-controlled wheelchair project.
 
 **Right now**
-- Contributing to **GSSoC 2026** (AI/Agents track)
 - Working on research papers
 - Building Android apps with Kotlin and Jetpack Compose
 - Simulating autonomous drones with ROS 2 and Gazebo
 
-**Roles:** Core member at SAE India · Junior core at Rotor FPV
+**Roles:** Junior core at SAE-VIT (design and marketing) · Junior core at Team RotorFPV · GirlScript Summer of Code (GSSoC) 2026 contributor, AI/Agents track
 
 ## Tech stack
 
@@ -45,9 +44,9 @@ I'm a 19-year-old student doing a **B.Tech in CSE (Cybersecurity) at VIT Vellore
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🧠 [**Brain-Controlled Wheelchair**](https://github.com/AfrinSAnish/bcw-project) | Wheelchair controlled with EEG signals. Hackathon winner. | Python (MNE), ML, Arduino, Webots |
-| 🚁 [**ADDC 2026**](https://github.com/AfrinSAnish/ADDC_2026) | Autonomous drone design and control architecture, simulated end to end. | ROS 2 Jazzy, Gazebo Harmonic |
-| 🔄 [**Hackgrid-26**](https://github.com/AfrinSAnish/Hackgrid-26) | Legacy modernization pipeline. It turns a legacy app's business logic into a modern app and checks that the two behave the same. | React, TypeScript, Express |
+| 🧠 [**Brain-Controlled Wheelchair**](https://github.com/AfrinSAnish/bcw-project) | Wheelchair controlled with EEG signals. | Python (MNE), ML, Arduino, Webots |
+| 🚁 [**ADDC 2026**](https://github.com/AfrinSAnish/ADDC_2026) | Team RotorFPV's autonomous search drone, tested in simulation. I wrote the mission, path-planning and QR-detection code. | ROS 2 Jazzy, Gazebo Harmonic |
+| 🔄 [**Hackgrid-26**](https://github.com/AfrinSAnish/Hackgrid-26) | Team prototype that rebuilds one sample legacy app as a modern web app. I worked on the generated app and the tests that compare the two. | React, TypeScript, Express |
 | 📱 [**Coin Tracker**](https://github.com/AfrinSAnish/coin-tracker) | Android app for tracking coins. | Kotlin |
 | 🎬 [**Netflix UI Clone**](https://github.com/AfrinSAnish/NetflixClone) | Streaming-style UI clone. | Kotlin |
 
